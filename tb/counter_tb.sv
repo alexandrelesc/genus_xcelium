@@ -22,24 +22,27 @@ module counter_tb;
         $display("time | rst | m | count");
 
         clk = 0;
-        rst = 0;
         m   = 1;
 
-        #12;
-        rst = 1;
 
-        m = 1;
-        #100;
+    	// Comeca desativado
+    	rst = 1;
 
-        m = 0;
-        #100;
+    	// Gera uma borda real de reset
+    	#2;
+    	rst = 0;
 
-        rst = 0;
-        #15;
-        rst = 1;
+    	// Mantém reset ativo por alguns ciclos
+    	#30;
+    	rst = 1;
 
-        m = 1;
-        #60;
+    	// Contagem crescente
+    	m = 1;
+    	#100;
+
+    	// Contagem decrescente
+    	m = 0;
+    	#100;
 
         $display("==== Fim da simulacao ====");
         $finish;

@@ -1,11 +1,11 @@
-# Projeto Counter - Genus + Xcelium + Simulação Pós-Síntese
+# Projeto Counter - Genus + Xcelium + Simulacao Pos Sintese
 
-Este projeto contém um exemplo completo para aula/laboratório:
+Este projeto contém um exemplo completo:
 
-1. Simulação RTL com Xcelium
-2. Síntese com Cadence Genus
-3. Relatórios de área, potência, gates e timing
-4. Simulação pós-síntese usando a netlist gerada pelo Genus
+1. Simulacao RTL com Xcelium
+2. Sintese com Cadence Genus
+3. Relatorios de áarea, potencia, gates e timing
+4. Simulacao pos sintese usando a netlist gerada pelo Genus
 
 ## Estrutura
 
@@ -39,7 +39,7 @@ ou diretamente:
 xrun -64bit -sv tb/counter_tb.sv source/counter.sv
 ```
 
-## 2. Síntese no Genus
+## 2. Sintese no Genus
 
 Antes, coloque sua biblioteca de timing em:
 
@@ -56,7 +56,7 @@ genus -files run_counter.tcl
 O Genus vai gerar:
 
 - netlist em `outputs/outputs_DATA/counter_netlist.v`
-- relatórios em `reports/reports_DATA/`
+- relatorios em `reports/reports_DATA/`
 
 ## 3. Simulação pós-síntese
 
@@ -68,8 +68,8 @@ Após a síntese, rode:
 
 ## Observação importante
 
-Para uma simulação pós-síntese industrial, você deve usar:
+Para uma simulaco posísintese industrial, voce�deve usar:
 
-- `.lib` no Genus para síntese/timing
-- `.v` oficial da biblioteca no Xcelium para simulação funcional
-- `.sdf` para simulação com atrasos reais
+- `.lib` no Genus para sintese/timing
+- `.v` oficial da biblioteca no Xcelium para simulacao funcional
+- `.sdf` para simulacao com atrasos reais

@@ -11,7 +11,7 @@ set LIB_PATH  $LOCAL_DIR/library
 
 # Biblioteca de timing (.lib)
 # Troque aqui caso sua biblioteca tenha outro nome.
-set LIBRARY   fast.lib
+set LIBRARY   gscl45nm.lib
 
 # RTL e top-level
 set RTL_FILE  counter.sv
